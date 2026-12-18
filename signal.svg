@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 118">
+<rect width="900" height="118" rx="12" fill="#100e22"/>
+<path stroke="#383064" fill="none" d="M0 93H900 M0 100H900 M0 107H900 M490 0L620 118M560 0L690 118M630 0L760 118M700 0L830 118"/>
+<path fill="none" stroke="#60eaff" stroke-width="2" d="M410 73H546L600 19H724L777 72H900M600 19L670 89H790L843 36H900"/>
+<g fill="#ff78bb"><circle cx="546" cy="73" r="6"/><circle cx="600" cy="19" r="6"/><circle cx="724" cy="19" r="6"/><circle cx="670" cy="89" r="6"/><circle cx="790" cy="89" r="6"/><circle cx="843" cy="36" r="6"/></g>
+<text x="34" y="49" font-family="monospace" font-size="29" fill="#ff89cb">NATÁLIA / 00</text><text x="36" y="79" font-family="monospace" font-size="17" fill="#8ef5ff">BR ▸ SHANGHAI   //   AI</text></svg>
