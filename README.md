@@ -22,18 +22,17 @@
 
 ---
 
-## 🌸 AI & Research Portfolio
-
-Exploring artificial intelligence through academic research, reproducible experiments, open education, and collaborative software engineering.
-
-| Project | Area | Status |
-| --- | --- | --- |
-| [AI Foundations](https://github.com/NataliaDeLimaBatista/ai-foundations) | AI education & mathematical foundations | 🟡 In progress |
-| First-Semester Academic Performance Prediction | Educational data mining | 🔬 Research extension planned |
-| [FinSense-Vol](https://github.com/systemSpiderm/FinSense) | FinTech & financial NLP | ✅ Course presentation completed |
-| [Classroom Booking System](https://github.com/Hernyg/EIE60029-Project) | Software engineering | 🟡 In progress |
-
-[![Explore my research portfolio](https://img.shields.io/badge/Explore%20my%20research%20portfolio-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/users/NataliaDeLimaBatista/projects/2)
+<table align="center">
+  <thead>
+    <tr><th>Project</th><th>Area</th><th>Status</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><a href="https://github.com/NataliaDeLimaBatista/ai-foundations">AI Foundations</a> · <a href="https://github.com/NataliaDeLimaBatista/ai-foundations/wiki">Wiki</a></td><td align="center">AI education &amp; mathematical foundations</td><td align="center">🟡 In progress</td></tr>
+    <tr><td align="center"><a href="https://github.com/NataliaDeLimaBatista/first-semester-grade-prediction">First-Semester Academic Performance Prediction</a> · <a href="https://github.com/NataliaDeLimaBatista/first-semester-grade-prediction/wiki">Wiki</a></td><td align="center">Educational data mining</td><td align="center">🔬 Course research completed · Extension planned</td></tr>
+    <tr><td align="center"><a href="https://github.com/systemSpiderm/FinSense">FinSense-Vol</a></td><td align="center">FinTech &amp; financial NLP</td><td align="center">✅ Course presentation completed</td></tr>
+    <tr><td align="center"><a href="https://github.com/Hernyg/EIE60029-Project">Classroom Booking System</a></td><td align="center">Software engineering</td><td align="center">🟡 In progress</td></tr>
+  </tbody>
+</table>
 
 ---
 
