@@ -22,6 +22,21 @@
 
 ---
 
+## 🌸 AI & Research Portfolio
+
+Exploring artificial intelligence through academic research, reproducible experiments, open education, and collaborative software engineering.
+
+| Project | Area | Status |
+| --- | --- | --- |
+| [AI Foundations](https://github.com/NataliaDeLimaBatista/ai-foundations) | AI education & mathematical foundations | 🟡 In progress |
+| First-Semester Academic Performance Prediction | Educational data mining | 🔬 Research extension planned |
+| [FinSense-Vol](https://github.com/systemSpiderm/FinSense) | FinTech & financial NLP | ✅ Course presentation completed |
+| [Classroom Booking System](https://github.com/Hernyg/EIE60029-Project) | Software engineering | 🟡 In progress |
+
+[![Explore my research portfolio](https://img.shields.io/badge/Explore%20my%20research%20portfolio-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/users/NataliaDeLimaBatista/projects/2)
+
+---
+
 ## 🏆 Status
 
 <p align="center">
